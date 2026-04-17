@@ -15,13 +15,6 @@ I’m a 10th-grade student at **Bilim-Innovation Lyceum (BIL)** in Aqtobe, focus
 * 🥇 **Gold Medal** – Infomatrix Asia 2026 (International Project Competition)
 * 🥉 **Bronze Medal** – National AI Olympiad (Ranked **16th** in Kazakhstan)
 * 🏅 **8th Place** – Decentrathon 4.0 (Out of 1,500+ participants)
-
-###  Tech Stack:
-* **Languages:** C++, Python, JavaScript/TypeScript, Java (Robotics).
-* **Frontend:** React, Next.js, Tailwind CSS.
-* **Backend & DB:** Node.js, Supabase, PostgreSQL.
-* **AI/ML:** PyTorch, HuggingFace (BERT), OpenCV.
-
 ---
 
 ###  My Stats:
